@@ -1,5 +1,3 @@
-# Generic OU Layout
-
 This is a layout for OUs that @metamoof and @zardrastra have worked out from consulting:
 
 * Administrative
