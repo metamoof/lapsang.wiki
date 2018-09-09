@@ -1,6 +1,5 @@
 # Active Directory Baseline Configuration
 
-***
 * Check if AD is replicating
 * Check for lethal combinations of access roles
 * [Check if password complexity has been defined by policy #17](https://github.com/metamoof/lapsang/issues/17)
@@ -16,7 +15,6 @@
 
 # User and Roles Baseline Configuration
 
-***
 * LAPS tool not detected as present in environment
 * Service accounts not restricted (interactive login permitted etc.)
 * Service accounts running in too privileged a state
