@@ -3,7 +3,7 @@
 ***
 * Check if AD is replicating
 * Check for lethal combinations of access roles
-* Check if password complexity has been defined by policy
+* Check if password complexity has been defined by policy #17
 * Check if lockout threshold has been set or is too low
 * Check if lockout observation window has been set
 * Check if lockout time out has been set
