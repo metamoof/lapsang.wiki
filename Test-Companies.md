@@ -19,3 +19,14 @@ IT is managed centrally from the East Grinstead office, and the IT Manager is Sp
 The main IT team is spread out over three offices: East Grinstead, UK, Boston, USA, Dispur, India
 
 There are also associated IT teams in the Chinese company, which has a separate department in the Fuzhou office. With the acquisition of INCA SA, there is also another IT department in the Cusco office.
+
+# Company Structure
+
+* Lapsang (Holdings) Ltd. East Grinstead, Surrey, UK
+  * Lapsang Trading (UK) Ltd. East Grinstead, Surrey, UK
+  * Lapsang Logistics (UK) Ltd. East Grinstead, Surrey, UK
+  * Lapsang Holdings (USA) LLC. - Wilmington, Delaware, USA
+    * Lapsang Trading (USA) LLC. - Boston, Massachusetts, USA
+  * Lapsang Tea Traders Ltd. Dispur, Assam, India
+  * Lapsang Tea Blossom Wanchei Ltd. Fuzhou, China
+  * Indústrias Chocolateras Asociadas, S.A., Cusco, Peru
