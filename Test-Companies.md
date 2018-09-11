@@ -30,3 +30,76 @@ There are also associated IT teams in the Chinese company, which has a separate 
   * Lapsang Tea Traders Ltd. Dispur, Assam, India
   * Lapsang Tea Blossom Wanchei Ltd. Fuzhou, China
   * Indústrias Chocolateras Asociadas, S.A., Cusco, Peru
+
+# Staffing
+
+## Central Management
+
+* CEO: Ciaran D. Sinclair
+  * Secretary:
+
+## Finance Department
+
+* CFO: Paul Mansfield
+  * Head of accounting: 
+    * Bookkeeper:
+    * Accounts Receivable:
+    * Accounts Payable:
+  * Financial Manager (India):
+    * Accountant: 
+    * Accounts payable:
+  * Financial Manager (China):
+  * Mergers and Acquisitions:
+
+## Operations Department
+
+* COO: 
+  * Purchasing (UK):
+  * Head of purchasing (India):
+  * Head of purchasing (China):
+  * Purchasing Agent (Sri Lanka, Freelance):
+  * Quality Assurance Manager:
+    * QA (India)
+    * QA (China)
+  * Fulfilment Manager:
+  * IT Manager:
+    * East Grinstead:
+      * Systems Administrator: 
+      * Systems Administrator:
+      * Helpdesk:
+      * Website Administrator:
+      * Website Administrator:
+  * Head of Logistics:
+    * Logistics Agent:
+    * Logistics Agent (USA):
+    * Logistics Agent (China)
+    * Logistics Agent (India):
+    * Warehouse Manager:
+      * Warehouse operator:
+      * Warehouse operator:
+
+## Sales & Marketing:
+
+* CMO:
+  * Large Accounts:
+  * Large Accounts (USA):
+  * Key Accounts Manager:
+  * Key Accounts Manager:
+  * Key Accounts Manager (USA):
+  * Key Accounts Manager (USA):
+  * Inside Sales:
+  * Inside Sales:
+
+
+## Compliance and Legal
+
+* Compliance Manager:
+* Legal Officer (external):
+
+## Human Resources
+
+* Head of HR: 
+  * Employee Relations:
+  * Payroll:
+  * Training and Development:
+  * Health and Safety:
